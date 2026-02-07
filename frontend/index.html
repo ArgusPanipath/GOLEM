@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARGUS Blockchain Interface</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/6.10.0/ethers.umd.min.js" defer></script>
+    <script src="abis.js" defer></script>
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+    <div class="container">
+        <div id="debug-console"
+            style="background: #000; color: #0f0; padding: 10px; margin-bottom: 20px; border-radius: 5px; font-family: monospace; max-height: 200px; overflow-y: scroll; display: none;">
+            <strong>Debug Log:</strong><br>
+        </div>
+        <header>
+            <h1>🛡️ ARGUS Blockchain</h1>
+            <p>Decentralized Package Analysis on Polygon Amoy</p>
+            <button id="connectWallet" class="btn primary">Connect Wallet</button>
+            <p id="walletAddress" class="status-text">Not Connected</p>
+        </header>
+
+        <section class="card">
+            <h2>📦 Register Package (Cerberus)</h2>
+            <div class="form-group">
+                <label>Package Name</label>
+                <input type="text" id="regName" placeholder="e.g. react">
+            </div>
+            <div class="form-group">
+                <label>Version</label>
+                <input type="text" id="regVersion" placeholder="e.g. 18.2.0">
+            </div>
+            <div class="form-group">
+                <label>Merkle Root (Hex)</label>
+                <input type="text" id="regMerkle" placeholder="0x..."
+                    value="0x1234567890123456789012345678901234567890123456789012345678901234">
+            </div>
+            <button id="btnRegister" class="btn secondary">Register Package</button>
+            <div id="regStatus" class="status-msg"></div>
+        </section>
+
+        <section class="card">
+            <h2>🛡️ Submit Analysis (Argus)</h2>
+            <div class="form-group">
+                <label>Package ID</label>
+                <input type="text" id="anaPackageId" placeholder="Produced from registration">
+            </div>
+            <div class="form-group">
+                <label>Threat Level (0-4)</label>
+                <select id="anaLevel">
+                    <option value="0">NONE</option>
+                    <option value="1">LOW</option>
+                    <option value="2">MEDIUM</option>
+                    <option value="3">HIGH</option>
+                    <option value="4">CRITICAL</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Threat Score (0-100)</label>
+                <input type="number" id="anaScore" placeholder="e.g. 85">
+            </div>
+            <div class="form-group">
+                <label>IPFS CID</label>
+                <input type="text" id="anaCid" placeholder="Qm..."
+                    value="QmWATWQ7fVPP2EFGu71UkfnqhYXDYH566qy47CnJDgvs8u">
+            </div>
+            <button id="btnSubmitAnalysis" class="btn secondary">Submit Analysis</button>
+            <div id="anaStatus" class="status-msg"></div>
+        </section>
+
+        <section class="card">
+            <h2>🔍 Lookup Results</h2>
+            <div class="form-group">
+                <label>Package ID</label>
+                <input type="text" id="viewPackageId" placeholder="0x...">
+            </div>
+            <button id="btnLookup" class="btn primary">Lookup</button>
+
+            <div id="resultDisplay" class="result-box hidden">
+                <h3>Analysis Result</h3>
+                <p><strong>Threat Level:</strong> <span id="resLevel"></span></p>
+                <p><strong>Score:</strong> <span id="resScore"></span></p>
+                <p><strong>IPFS:</strong> <a id="resIpfs" href="#" target="_blank">View Report</a></p>
+                <p><strong>Analyzed By:</strong> <span id="resBy"></span></p>
+            </div>
+        </section>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,8 @@
+{
+  "packageRegistry": "0x4A1578B25434CFF4b92FE029317AA02A5cd2bD01",
+  "analysisResults": "0x4BEEf6AAa76bb71c6107c0EF22033a64c579d22C",
+  "governanceMultisig": "0x1c1AD151b744263aFb61c7B20C3e2d3419e4899d",
+  "auditTrail": "0x2ADA1e06f678E1314E613911380C9fee73fc83A7",
+  "network": "localhost",
+  "deploymentTimestamp": 1770467643194
+}

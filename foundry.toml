@@ -1,0 +1,28 @@
+[profile.default]
+src = "contracts"
+out = "out"
+libs = ["node_modules", "lib"]
+solc_version = "0.8.24"
+optimizer = true
+optimizer_runs = 200
+via_ir = true
+
+# Remappings for OpenZeppelin
+remappings = [
+    "@openzeppelin/=node_modules/@openzeppelin/",
+]
+
+[rpc_endpoints]
+polygon = "${POLYGON_RPC}"
+polygonMumbai = "${POLYGON_MUMBAI_RPC}"
+polygonAmoy = "${POLYGON_AMOY_RPC}"
+
+[etherscan]
+polygon = { key = "${POLYGONSCAN_API_KEY}" }
+polygonMumbai = { key = "${POLYGONSCAN_API_KEY}" }
+polygonAmoy = { key = "${POLYGONSCAN_API_KEY}" }
+
+[fmt]
+line_length = 100
+tab_width = 4
+bracket_spacing = true

@@ -1,0 +1,55 @@
+{
+  "name": "golem-package-analysis",
+  "version": "1.0.0",
+  "description": "Decentralized Package Analysis System on Polygon",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "test:services": "ts-node --transpile-only test/BatchWriter.test.ts",
+    "deploy": "hardhat run scripts/deploy.ts",
+    "setup-roles": "hardhat run scripts/setup-roles.ts",
+    "generate-keys": "bash scripts/generate-keys.sh",
+    "lint": "eslint . --ext .ts",
+    "format": "prettier --write \"**/*.{ts,sol,json,md}\""
+  },
+  "keywords": [
+    "blockchain",
+    "polygon",
+    "security",
+    "package-analysis",
+    "hardhat",
+    "foundry"
+  ],
+  "author": "ARGUS Team",
+  "license": "MIT",
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.1",
+    "dotenv": "^16.4.1",
+    "ethers": "^6.10.0",
+    "axios": "^1.6.5"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^3.0.5",
+    "@nomicfoundation/hardhat-foundry": "^1.1.1",
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@nomicfoundation/hardhat-verify": "^2.0.3",
+    "@typechain/ethers-v6": "^0.5.1",
+    "@typechain/hardhat": "^9.1.0",
+    "@types/chai": "^4.3.11",
+    "@types/mocha": "^10.0.6",
+    "@types/node": "^20.11.5",
+    "@typescript-eslint/eslint-plugin": "^6.19.0",
+    "@typescript-eslint/parser": "^6.19.0",
+    "chai": "^4.4.1",
+    "eslint": "^8.56.0",
+    "hardhat": "^2.19.4",
+    "hardhat-gas-reporter": "^1.0.9",
+    "prettier": "^3.2.4",
+    "prettier-plugin-solidity": "^1.3.1",
+    "solidity-coverage": "^0.8.5",
+    "ts-node": "^10.9.2",
+    "typechain": "^8.3.2",
+    "typescript": "^5.3.3"
+  }
+}

@@ -1,0 +1,17 @@
+{
+    "data": {
+        "name": "argus-core-library",
+        "version": "2.1.0",
+        "merkleRoot": "0x746573742d6d65726b6c652d726f6f742d646174612d31323334353637383930",
+        "ecosystem": "npm",
+        "sourceUrl": "https://github.com/argus-security/core",
+        "discoveredAt": 1707310000,
+        "description": "Core security library for ARGUS threat detection",
+        "author": "ARGUS Security Team",
+        "license": "MIT"
+    },
+    "signature": "0x5d53c306d1dbf7d983e9a7e8b2f8a8f8a8f8a8f8a8f8a8f8a8f8a8f8a8f8a8f85d53c306d1dbf7d983e9a7e8b2f8a8f8a8f8a8f8a8f8a8f8a8f8a8f8a8f8a8f81b",
+    "signerAddress": "0x2Ba5a3a795E097A0846aBdE072eF899F4320EbEd",
+    "timestamp": 1707310500000,
+    "nonce": "550e8400-e29b-41d4-a716-446655440000"
+}

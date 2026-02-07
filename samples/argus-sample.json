@@ -1,0 +1,19 @@
+{
+    "data": {
+        "packageId": "0x5d53c306d1dbf7d983e9a7e8b2f8a8f8a8f8a8f8a8f8a8f8a8f8a8f8a8f8a8f8",
+        "threatLevel": 3,
+        "threatScore": 85,
+        "ipfsCid": "QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco",
+        "packageName": "argus-core-library",
+        "packageVersion": "2.1.0",
+        "analyzedAt": 1707311000,
+        "toolsUsed": [
+            "static-analysis-pro",
+            "dependency-checker"
+        ]
+    },
+    "signature": "0x8a8f8a8f8a8f8a8f8a8f8a8f8a8f8a8f8a8f8a8f8a8f8a8f8a8f8a8f8a8f8a8f8a8f8a8f8a8f8a8f8a8f8a8f8a8f8a8f8a8f8a8f8a8f8a8f8a8f8a8f8a8f81c",
+    "signerAddress": "0xF7268fc698094Dbd1d845a99E2A303B6e7F6361f",
+    "timestamp": 1707311500000,
+    "nonce": "660e8400-e29b-41d4-a716-446655440001"
+}
